@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1340
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contabilidad", "Contabilidad\Contabilidad.csproj", "{94F1086E-C289-4C58-BCDC-E0F7B3226EF9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94F1086E-C289-4C58-BCDC-E0F7B3226EF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94F1086E-C289-4C58-BCDC-E0F7B3226EF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94F1086E-C289-4C58-BCDC-E0F7B3226EF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94F1086E-C289-4C58-BCDC-E0F7B3226EF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC1C4FC8-035D-4DC7-B0F4-92C6E9200DE5}
+	EndGlobalSection
+EndGlobal

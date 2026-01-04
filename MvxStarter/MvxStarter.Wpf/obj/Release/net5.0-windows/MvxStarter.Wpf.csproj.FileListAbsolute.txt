@@ -1,0 +1,29 @@
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\MvvmCross.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\MvvmCross.Platforms.Wpf.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\MvxStarter.Core.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\MvxStarter.Core.pdb
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.csprojAssemblyReference.cache
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MainWindow.g.cs
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Views\SueldoView.g.cs
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\App.g.cs
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MainWindow.baml
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Views\SueldoView.baml
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.AssemblyInfoInputs.cache
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.AssemblyInfo.cs
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.csproj.CoreCompileInputs.cache
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.csproj.CopyComplete
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\MvxStarter.Wpf.genruntimeconfig.cache
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.exe
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.deps.json
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.runtimeconfig.json
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.runtimeconfig.dev.json
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\ref\Calculadora Sueldo.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\bin\Release\net5.0-windows\Calculadora Sueldo.pdb
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Calculadora Sueldo_MarkupCompile.cache
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Calculadora Sueldo_MarkupCompile.lref
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Calculadora Sueldo.g.resources
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Calculadora Sueldo.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\ref\Calculadora Sueldo.dll
+C:\dev\MvxStarter\MvxStarter.Wpf\obj\Release\net5.0-windows\Calculadora Sueldo.pdb

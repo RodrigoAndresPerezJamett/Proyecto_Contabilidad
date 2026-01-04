@@ -1,0 +1,12 @@
+C:\dev\MvxStarter\MvxStarter.Core\bin\Debug\net5.0\MvxStarter.Core.deps.json
+C:\dev\MvxStarter\MvxStarter.Core\bin\Debug\net5.0\MvxStarter.Core.dll
+C:\dev\MvxStarter\MvxStarter.Core\bin\Debug\net5.0\ref\MvxStarter.Core.dll
+C:\dev\MvxStarter\MvxStarter.Core\bin\Debug\net5.0\MvxStarter.Core.pdb
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.csprojAssemblyReference.cache
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.AssemblyInfoInputs.cache
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.AssemblyInfo.cs
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.csproj.CoreCompileInputs.cache
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.dll
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\ref\MvxStarter.Core.dll
+C:\dev\MvxStarter\MvxStarter.Core\obj\Debug\net5.0\MvxStarter.Core.pdb

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ooLwJRZje7BN8Op1+RZYPwnIdMV9Y55f17FqpL6UwgaBHlrLpLVdzHLg4/RVmYL8EF8E9o4jC3MqEFUpc7vymg==",
+  "success": true,
+  "projectFilePath": "C:\\dev\\MvxStarter\\MvxStarter.Wpf\\MvxStarter.Wpf.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rodri\\.nuget\\packages\\mvvmcross\\7.1.2\\mvvmcross.7.1.2.nupkg.sha512",
+    "C:\\Users\\Rodri\\.nuget\\packages\\mvvmcross.platforms.wpf\\7.1.2\\mvvmcross.platforms.wpf.7.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}

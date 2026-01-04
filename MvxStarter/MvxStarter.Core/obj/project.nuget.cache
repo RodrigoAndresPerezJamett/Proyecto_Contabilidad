@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Uj6ydUDF89jJYm+EDcIW5QMUAJfA/9/5ADvJpZvggz1GNNdYLY2nDA/g8Q+aSUlldLpN6/+Mppv0NdpD6ayOJg==",
+  "success": true,
+  "projectFilePath": "C:\\dev\\MvxStarter\\MvxStarter.Core\\MvxStarter.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rodri\\.nuget\\packages\\mvvmcross\\7.1.2\\mvvmcross.7.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}

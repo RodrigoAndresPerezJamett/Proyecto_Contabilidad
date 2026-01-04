@@ -1,0 +1,89 @@
+﻿<UserControl x:Class="ComprasVentas.MonthFiles"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ComprasVentas"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="20"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="20"></ColumnDefinition>
+            <ColumnDefinition Width="70"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="50"></ColumnDefinition>
+            <ColumnDefinition Width="20"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="1" Grid.Column="1" Text="Meses" TextAlignment="Center" FontSize="14" Background="#e84545"  ></TextBlock>
+        <TextBlock Grid.Row="1" Grid.Column="2" x:Name="Title" Text="Archivos seleccionados" FontSize="14" TextAlignment="Center" Background="#e84545"  ></TextBlock>
+
+        <TextBlock Grid.Row="2" Grid.Column="1" Text="Enero" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="2" Grid.Column="2" x:Name="FileEnero" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="2" Grid.Column="3" x:Name="EneroBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="3" Grid.Column="1" Text="Febrero" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="3" Grid.Column="2" x:Name="FileFebrero" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="3" Grid.Column="3" x:Name="FebreroBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="4" Grid.Column="1" Text="Marzo" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="4" Grid.Column="2" x:Name="FileMarzo" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="4" Grid.Column="3" x:Name="MarzoBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="5" Grid.Column="1" Text="Abril" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="5" Grid.Column="2" x:Name="FileAbril" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="5" Grid.Column="3" x:Name="AbrilBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="6" Grid.Column="1" Text="Mayo" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="6" Grid.Column="2" x:Name="FileMayo" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="6" Grid.Column="3" x:Name="MayoBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="7" Grid.Column="1" Text="Junio" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="7" Grid.Column="2" x:Name="FileJunio" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="7" Grid.Column="3" x:Name="JunioBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="8" Grid.Column="1" Text="Julio" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="8" Grid.Column="2" x:Name="FileJulio" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="8" Grid.Column="3" x:Name="JulioBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="9" Grid.Column="1" Text="Agosto" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="9" Grid.Column="2" x:Name="FileAgosto" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="9" Grid.Column="3" x:Name="AgostoBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="10" Grid.Column="1" Text="Septiembre" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="10" Grid.Column="2" x:Name="FileSeptiembre" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="10" Grid.Column="3" x:Name="SeptiembreBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="11"  Grid.Column="1" Text="Octubre" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="11" Grid.Column="2" x:Name="FileOctubre" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="11" Grid.Column="3" x:Name="OctubreBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="12" Grid.Column="1" Text="Noviembre" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="12" Grid.Column="2" x:Name="FileNoviembre" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="12" Grid.Column="3" x:Name="NoviembreBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+        <TextBlock Grid.Row="13" Grid.Column="1" Text="Diciembre" TextAlignment="Center" Background="#903749"  ></TextBlock>
+        <TextBlock Grid.Row="13" Grid.Column="2" x:Name="FileDiciembre" Background="#53354a"  Padding="5,4,0,0"></TextBlock>
+        <Button    Grid.Row="13" Grid.Column="3" x:Name="DiciembreBtn" Click="ChangeFile_Click" Margin="8,2,8,2">. . .</Button>
+
+    </Grid>
+</UserControl>

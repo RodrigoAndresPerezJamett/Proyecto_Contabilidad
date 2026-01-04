@@ -1,0 +1,29 @@
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\MainWindow.g.cs
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\App.g.cs
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\MainWindow.baml
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\ComprasVentas.Properties.Resources.resources
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\ComprasVentas.csproj.GenerateResource.cache
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\ComprasVentas.csproj.CoreCompileInputs.cache
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\ClosedXML.dll
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\DocumentFormat.OpenXml.dll
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\ExcelNumberFormat.dll
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\System.IO.Packaging.dll
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\ClosedXML.pdb
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\ClosedXML.xml
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\DocumentFormat.OpenXml.xml
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\ExcelNumberFormat.xml
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\DropFiles.g.cs
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\MonthFiles.g.cs
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\DropFiles.baml
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\MonthFiles.baml
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\ComprasVentas.csproj.CopyComplete
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\Registros Compra Venta.exe.config
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\Registros Compra Venta.exe
+C:\dev\ComprasVentas\ComprasVentas\bin\Release\Registros Compra Venta.pdb
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\Registros Compra Venta_MarkupCompile.cache
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\Registros Compra Venta_MarkupCompile.lref
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\Registros Compra Venta.g.resources
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\Registros Compra Venta.exe
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\Registros Compra Venta.pdb
+C:\dev\ComprasVentas\ComprasVentas\obj\Release\ComprasVentas.csprojAssemblyReference.cache
